@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Document Confidențial</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: linear-gradient(135deg, #eef1f5, #dfe6ee);
+      padding:40px;
+    }
+    .card {
+      max-width:420px;
+      margin:auto;
+      background:#fff;
+      padding:30px;
+      border-radius:14px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.15);
+      text-align:center;
+    }
+    .header {
+      font-size:13px;
+      color:#666;
+      margin-bottom:20px;
+    }
+    h1 {
+      font-size:22px;
+      margin-bottom:15px;
+      color:#222;
+    }
+    p {
+      color:#444;
+      font-size:14px;
+      line-height:1.6;
+    }
+    .btn {
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 22px;
+      background:#1a1a1a;
+      color:#fff;
+      text-decoration:none;
+      border-radius:8px;
+      transition:0.3s;
+    }
+    .btn:hover {
+      background:#333;
+    }
+    .hidden {
+      opacity:0;
+      transform:translateY(30px);
+      transition:0.8s;
+      margin-top:25px;
+    }
+    .show {
+      opacity:1;
+      transform:translateY(0);
+    }
+    .love {
+      color:#e60023;
+      font-size:18px;
+      font-weight:bold;
+      margin-bottom:10px;
+    }
+    img {
+      width:100%;
+      border-radius:12px;
+      margin-top:15px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <b>CABINET DE AVOCAT</b><br>
+    Popescu & Asociații<br>
+    Departament Relații Personale
+  </div>
+
+  <h1>Notificare privind un document confidențial</h1>
+
+  <p>
+    Stimată doamnă Cristina,<br><br>
+    Prin prezenta vă informăm că a fost redactat un document personal, cu caracter profund emoțional.<br><br>
+    Accesarea acestuia poate avea efecte ireversibile asupra inimii.
+  </p>
+
+  <a href="#" class="btn" onclick="showLove()">ACCESEAZĂ DOCUMENTUL</a>
+
+  <div id="love" class="hidden">
+    <p class="love">
+      Te iubesc enorm ❤️<br>
+      Nu te las niciodată
+    </p>
+
+    <p>
+      Cristina…<br><br>
+      Nu există zi în care să nu-mi fie dor de tine.<br>
+      Nu există clipă fără tine în gândurile mele.<br><br>
+      Ești liniștea mea și motivul meu.<br>
+      Chiar și departe… ești aici.<br><br>
+      Pentru totdeauna,<br>
+      al tău… Cristian ❤️
+    </p>
+
+    <img src="POZA-VOASTRA.jpg">
+  </div>
+</div>
+
+<script>
+function showLove() {
+  document.getElementById("love").classList.add("show");
+}
+</script>
+
+</body>
+  </html>
