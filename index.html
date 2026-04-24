@@ -1,70 +1,109 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Document Confidențial</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document Confidential</title>
   <style>
     body {
-      font-family: Arial;
-      background: linear-gradient(135deg, #eef1f5, #dfe6ee);
-      padding:40px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
     }
     .card {
-      max-width:420px;
-      margin:auto;
-      background:#fff;
-      padding:30px;
-      border-radius:14px;
-      box-shadow:0 10px 25px rgba(0,0,0,0.15);
-      text-align:center;
+      max-width: 400px;
+      width: 100%;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.3);
     }
     .header {
-      font-size:13px;
-      color:#666;
-      margin-bottom:20px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #888;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 15px;
     }
     h1 {
-      font-size:22px;
-      margin-bottom:15px;
-      color:#222;
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #2c3e50;
+      font-weight: 600;
     }
     p {
-      color:#444;
-      font-size:14px;
-      line-height:1.6;
+      color: #5d6d7e;
+      font-size: 15px;
+      line-height: 1.6;
     }
     .btn {
-      display:inline-block;
-      margin-top:20px;
-      padding:12px 22px;
-      background:#1a1a1a;
-      color:#fff;
-      text-decoration:none;
-      border-radius:8px;
-      transition:0.3s;
+      display: inline-block;
+      margin-top: 25px;
+      padding: 15px 30px;
+      background: #2c3e50;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      font-size: 13px;
+      transition: all 0.4s ease;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      border: none;
+      cursor: pointer;
     }
     .btn:hover {
-      background:#333;
+      background: #1a252f;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
     }
-    .hidden {
-      opacity:0;
-      transform:translateY(30px);
-      transition:0.8s;
-      margin-top:25px;
+    /* Stil pentru sectiunea ascunsa */
+    #love {
+      display: none;
+      opacity: 0;
+      transform: scale(0.9);
+      transition: all 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px dashed #ddd;
     }
-    .show {
-      opacity:1;
-      transform:translateY(0);
+    #love.show {
+      display: block;
+      opacity: 1;
+      transform: scale(1);
     }
-    .love {
-      color:#e60023;
-      font-size:18px;
-      font-weight:bold;
-      margin-bottom:10px;
+    .love-text {
+      color: #e60023;
+      font-size: 19px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      display: block;
+    }
+    .signature {
+      font-style: italic;
+      margin-top: 20px;
+      color: #34495e;
+      display: block;
     }
     img {
-      width:100%;
-      border-radius:12px;
-      margin-top:15px;
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      border: 3px solid #fff;
+    }
+    .heart {
+      color: #e60023;
+      font-size: 24px;
+      margin: 10px 0;
     }
   </style>
 </head>
@@ -73,45 +112,58 @@
 <div class="card">
   <div class="header">
     <b>CABINET DE AVOCAT</b><br>
-    Popescu & Asociații<br>
-    Departament Relații Personale
+    Popescu & Asociatii<br>
+    Departament Relatii Personale
   </div>
 
-  <h1>Notificare privind un document confidențial</h1>
+  <h1>Notificare privind un document confidential</h1>
 
   <p>
-    Stimată doamnă Cristina,<br><br>
-    Prin prezenta vă informăm că a fost redactat un document personal, cu caracter profund emoțional.<br><br>
+    Stimata doamna Cristina,<br><br>
+    Prin prezenta va informam ca a fost redactat un document personal, cu caracter profund emotional.<br><br>
     Accesarea acestuia poate avea efecte ireversibile asupra inimii.
   </p>
 
-  <a href="#" class="btn" onclick="showLove()">ACCESEAZĂ DOCUMENTUL</a>
+  <button class="btn" id="mainBtn" onclick="showLove()">ACCESEAZA DOCUMENTUL</button>
 
-  <div id="love" class="hidden">
-    <p class="love">
-      Te iubesc enorm ❤️<br>
-      Nu te las niciodată
-    </p>
-
+  <div id="love">
+    <span class="love-text">Te iubesc enorm ❤️</span>
+    
     <p>
-      Cristina…<br><br>
-      Nu există zi în care să nu-mi fie dor de tine.<br>
-      Nu există clipă fără tine în gândurile mele.<br><br>
-      Ești liniștea mea și motivul meu.<br>
-      Chiar și departe… ești aici.<br><br>
-      Pentru totdeauna,<br>
-      al tău… Cristian ❤️
+      Cristina...<br><br>
+      Nu exista zi in care sa nu-mi fie dor de tine. 
+      Nu exista clipa fara tine in gandurile mele.<br><br>
+      Esti linistea mea si motivul meu. 
+      Chiar si departe... esti aici.
     </p>
 
-    <img src="POZA-VOASTRA.jpg">
+    <span class="signature">Pentru totdeauna,<br>al tau... Cristian ❤️</span>
+
+    <img src="poza.jpg" alt="Noi doi">
   </div>
 </div>
 
 <script>
 function showLove() {
-  document.getElementById("love").classList.add("show");
+  const loveDiv = document.getElementById("love");
+  const btn = document.getElementById("mainBtn");
+  
+  // Ascundem butonul cu un fade out fin
+  btn.style.opacity = "0";
+  setTimeout(() => {
+    btn.style.display = "none";
+    
+    // Afisam continutul cu animatie
+    loveDiv.classList.add("show");
+    
+    // Scroll automat pana jos ca sa vada tot mesajul si poza
+    window.scrollTo({
+      top: document.body.scrollHeight,
+      behavior: 'smooth'
+    });
+  }, 400);
 }
 </script>
 
 </body>
-  </html>
+</html>
